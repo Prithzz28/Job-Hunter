@@ -1,0 +1,2 @@
+requests>=2.28
+pypdf>=4          # optional: read PDF resumes (pdftotext also works)

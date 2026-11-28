@@ -1,0 +1,23 @@
+Aarav Kulkarni
+Bengaluru, Karnataka, India | +91 98450 00000 | aarav.k@example.com | github.com/aarav-example
+
+EDUCATION
+B.E. Computer Science, RV College of Engineering, Bengaluru          2023 – 2027 (expected)
+CGPA: 8.6/10
+
+EXPERIENCE
+Web Development Intern, Pixelforge Studios, Bengaluru                 May 2026 – July 2026
+• Built React + TypeScript dashboard components and REST API integrations with Node.js/Express.
+• Wrote Jest unit tests and improved Lighthouse performance score from 62 to 91.
+
+PROJECTS
+CampusCart – College marketplace | React, Node.js, MongoDB, Express
+• MERN stack marketplace with JWT authentication, image uploads to AWS S3 and real-time chat (WebSockets).
+StudyBuddy AI | Python, FastAPI, LLM, RAG
+• Built a retrieval-augmented generation (RAG) study assistant using Hugging Face embeddings and FastAPI.
+
+TECHNICAL SKILLS
+Languages: JavaScript, TypeScript, Python, Java, C++
+Frameworks: React, Next.js, Node.js, Express, FastAPI, Tailwind CSS
+Databases & Tools: MongoDB, PostgreSQL, Git, Docker, Linux
+Coursework: Data Structures & Algorithms, DBMS, Operating Systems, Computer Networks

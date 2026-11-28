@@ -1,0 +1,28 @@
+JORDAN RIVERA
+Senior Software Engineer
+Austin, TX · (512) 555-0142 · jordan.rivera@example.com · github.com/jrivera-example
+
+SUMMARY
+Backend engineer with 9 years of experience building high-throughput distributed systems in Go and Python.
+Led migration of a monolith to Kubernetes-based microservices serving 40M requests/day.
+
+EXPERIENCE
+Senior Software Engineer, Payments Platform — Lumenpay Inc., Austin, TX          Mar 2021 – Present
+• Designed an idempotent payment ledger in Go and PostgreSQL processing $2B/year with 99.99% availability.
+• Built event-driven pipelines on Kafka; cut settlement latency from 6 hours to 4 minutes.
+• Mentored 5 engineers; drove system design reviews and on-call improvements (SLOs, Prometheus, Grafana).
+
+Software Engineer II — Cartwheel Logistics, Remote                                  Jun 2018 – Feb 2021
+• Developed gRPC and REST APIs in Go for routing and dispatch; reduced p99 latency by 45%.
+• Introduced Terraform and GitHub Actions CI/CD; moved services from EC2 to AWS EKS.
+
+Software Engineer — BrightBase Analytics, Dallas, TX                                Jul 2016 – May 2018
+• Built Python/Django services and Redis caching for a multi-tenant analytics product.
+
+EDUCATION
+B.S. Computer Science, University of Texas at Dallas                                2012 – 2016
+
+SKILLS
+Languages: Go, Python, SQL, Bash
+Infrastructure: AWS, Kubernetes, Docker, Terraform, Kafka, Redis, PostgreSQL, gRPC, Prometheus
+Practices: Distributed systems, microservices, system design, CI/CD, observability

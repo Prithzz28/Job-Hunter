@@ -1,0 +1,26 @@
+# --- your personal data: never commit these ---
+/*.pdf
+/*.docx
+/*.doc
+/*.odt
+/*[Rr][Ee][Ss][Uu][Mm][Ee]*
+/[Cc][Vv].*
+/config.json
+/.env
+/jobs_tracker.csv
+/report.html
+/matches.json
+/cover_letters/
+/results/
+*.bak
+run.log
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
