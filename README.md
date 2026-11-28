@@ -54,7 +54,7 @@ Searching...
 ## Quick start
 
 ```bash
-git clone https://github.com/<you>/job-hunter.git
+git clone https://github.com/<Github_username>/job-hunter.git
 cd job-hunter
 pip install ".[pdf]"            # or: pip install -r requirements.txt
 
