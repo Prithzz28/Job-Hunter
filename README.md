@@ -66,7 +66,7 @@ Open `results/<resume-name>/report.html`. That's it.
 **Windows (PowerShell or Command Prompt):** the same steps work. Use `py` instead of `python3`:
 
 ```powershell
-git clone https://github.com/<you>/job-hunter.git
+git clone https://github.com/<Github_username>/job-hunter.git
 cd job-hunter
 py -m pip install ".[pdf]"
 py -m job_hunter C:\path\to\resume.pdf      # or: job-hunter C:\path\to\resume.pdf
