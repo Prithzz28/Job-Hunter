@@ -63,6 +63,18 @@ job-hunter path/to/resume.pdf   # or without installing: python3 job_hunter.py p
 
 Open `results/<resume-name>/report.html`. That's it.
 
+**Windows (PowerShell or Command Prompt):** the same steps work. Use `py` instead of `python3`:
+
+```powershell
+git clone https://github.com/<you>/job-hunter.git
+cd job-hunter
+py -m pip install ".[pdf]"
+py -m job_hunter C:\path\to\resume.pdf      # or: job-hunter C:\path\to\resume.pdf
+start results\<resume-name>\report.html
+```
+
+If `job-hunter` isn't found after installing, pip's Scripts folder isn't on your PATH; `py -m job_hunter` always works.
+
 Try it with one of the sample resumes first:
 
 ```bash
@@ -156,7 +168,8 @@ crontab -e
 0 9 * * * cd ~/job-hunter && job-hunter resume.pdf >> run.log 2>&1
 ```
 
-**Windows:** Task Scheduler → Create Basic Task → Daily → Program `job-hunter`, arguments `C:\path\to\resume.pdf`.
+**Windows:** Task Scheduler → Create Basic Task → Daily → Program `py`, arguments `-m job_hunter C:\path\to\resume.pdf`,
+"Start in" set to your `job-hunter` folder (so `config.json` and `results\` are found).
 
 ## FAQ
 

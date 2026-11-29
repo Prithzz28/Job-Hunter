@@ -139,7 +139,17 @@ def to_row(j, today):
             "source": j["source"], "url": j["url"], "posted": j.get("posted", ""), "first_seen": today, "notes": ""}
 
 
+def _safe_console():
+    """Windows consoles often use cp1252/cp437; never crash on a job title with emoji or non-Latin text."""
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(errors="replace")
+        except (AttributeError, ValueError):
+            pass
+
+
 def main(argv=None):
+    _safe_console()
     a = parse_args(argv)
     sources.VERBOSE = a.verbose
     cfg = apply_cli_overrides(load_config(a.config), a)

@@ -26,7 +26,7 @@ def load_resume(path):
         return _read_docx(path)
     if ext in (".doc", ".odt", ".rtf", ".pages"):
         raise ValueError(f"{ext} files aren't supported. Save your resume as PDF, DOCX or TXT.")
-    return path.read_text(encoding="utf-8", errors="replace")
+    return path.read_text(encoding="utf-8-sig", errors="replace")
 
 
 def _read_pdf(path):
@@ -38,7 +38,8 @@ def _read_pdf(path):
     except ImportError:
         pass
     if shutil.which("pdftotext"):
-        out = subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True, text=True)
+        out = subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True,
+                             encoding="utf-8", errors="replace")
         if out.returncode == 0 and out.stdout.strip():
             return out.stdout
     raise RuntimeError("Can't read PDF: run `pip install pypdf` (or install poppler's pdftotext), "

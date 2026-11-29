@@ -76,7 +76,7 @@ def load_env(*dirs):
     for d in dirs:
         f = Path(d) / ".env"
         if f.exists():
-            for line in f.read_text().splitlines():
+            for line in f.read_text(encoding="utf-8-sig", errors="replace").splitlines():
                 if "=" in line and not line.strip().startswith("#"):
                     k, v = line.split("=", 1)
                     os.environ.setdefault(k.strip().removeprefix("export ").strip(), v.strip().strip("\"'"))

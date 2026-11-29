@@ -43,9 +43,9 @@ def test_end_to_end_offline(tmp_path, monkeypatch):
     assert cli.main(args) == 0
     rows = list(csv.DictReader((out / "jobs_tracker.csv").open(encoding="utf-8-sig")))
     assert [r["url"] for r in rows] == ["https://jobs.test/1", "https://jobs.test/3"]
-    report = (out / "report.html").read_text()
+    report = (out / "report.html").read_text(encoding="utf-8")
     assert "Senior Backend Engineer" in report and "<script>x" not in report
-    data = json.loads((out / "matches.json").read_text())
+    data = json.loads((out / "matches.json").read_text(encoding="utf-8"))
     assert data["profile"]["roles"][0] == "backend" and len(data["matches"]) == 2
 
     # mark one as applied, run again: nothing new, status kept
@@ -55,7 +55,7 @@ def test_end_to_end_offline(tmp_path, monkeypatch):
         w.writeheader()
         w.writerows(rows)
     assert cli.main(args) == 0
-    assert "0 new job matches" in (out / "report.html").read_text()
+    assert "0 new job matches" in (out / "report.html").read_text(encoding="utf-8")
     assert load_tracker(out / "jobs_tracker.csv")["https://jobs.test/1"]["status"] == "Applied"
 
 
